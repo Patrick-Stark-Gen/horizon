@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ @title ?: 'Mon site' }}</title>
+
+    <!-- CSS principaux -->
+    <link rel="stylesheet" href="{{ @BASE }}/assets/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="{{ @BASE }}/assets/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="{{ @BASE }}/assets/css/owl.carousel.min.css"/>
+    <link rel="stylesheet" href="{{ @BASE }}/assets/css/owl.theme.default.min.css"/>
+    <link rel="stylesheet" href="{{ @BASE }}/assets/css/magnific-popup.css"/>
+    <link rel="stylesheet" href="{{ @BASE }}/assets/css/main.css"/>
+
+    <noscript>
+        <link rel="stylesheet" href="{{ @BASE }}/assets/css/noscript.css"/>
+    </noscript>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body>
+<!-- Wrapper global -->
+<div id="page-wrapper">
+
+    <!-- Header / Navigation -->
+    <include href="partials/header.html"/>
+
+    <!-- Contenu de page -->
+    {{ @content | raw }}
+
+    <!-- Footer -->
+    <include href="partials/footer.html"/>
+</div>
+
+<!-- JS principaux -->
+<script src="{{ @BASE }}/assets/js/jquery-3.3.1.min.js"></script>
+<script src="{{ @BASE }}/assets/js/bootstrap.bundle.min.js"></script>
+<script src="{{ @BASE }}/assets/js/owl.carousel.min.js"></script>
+<script src="{{ @BASE }}/assets/js/jquery.magnific-popup.min.js"></script>
+<script src="{{ @BASE }}/assets/js/main.js"></script>
+</body>
+</html>
